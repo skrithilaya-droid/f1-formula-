@@ -5,7 +5,7 @@ View the live dashboard on Tableau Public:
 [Open Interactive Dashboard](PASTE_YOUR_TABLEAU_LINK_HERE)
 
 ## Dashboard Preview
-![Dashboard Preview](dashboard.png)
+![Dashboard Preview](dashboard%20.png)
 
 ## Visuals Included
 * **Circuit Map:** Global distribution of Formula 1 race circuits.
